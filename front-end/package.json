@@ -1,59 +1,46 @@
 {
-	"name": "front-end",
-	"version": "0.1.0",
-	"private": true,
-	"dependencies": {
-		"@craco/craco": "^6.0.0",
-		"@headlessui/react": "^0.2.0",
-		"@tailwindcss/forms": "^0.2.1",
-		"@tailwindcss/postcss7-compat": "^2.0.2",
-		"@testing-library/jest-dom": "^5.11.4",
-		"@testing-library/react": "^11.1.0",
-		"@testing-library/user-event": "^12.1.10",
-		"@types/jest": "^26.0.15",
-		"@types/node": "^12.0.0",
-		"@types/react": "^16.9.53",
-		"@types/react-dom": "^16.9.8",
-		"@types/react-icons": "^3.0.0",
-		"@types/react-router-dom": "^5.1.6",
-		"autoprefixer": "^9.8.6",
-		"axios": "^0.21.0",
-		"formik": "^2.2.6",
-		"postcss": "^7.0.35",
-		"pure-react-carousel": "^1.27.6",
-		"react": "^17.0.1",
-		"react-dom": "^17.0.1",
-		"react-icons": "^4.1.0",
-		"react-router-dom": "^5.2.0",
-		"react-scripts": "4.0.1",
-		"react-tooltip": "^4.2.11",
-		"tailwindcss": "npm:@tailwindcss/postcss7-compat@^2.0.2",
-		"typescript": "^4.0.3",
-		"web-vitals": "^0.2.4",
-		"yup": "^0.32.8"
-	},
-	"scripts": {
-		"start": "craco start",
-		"build": "craco build",
-		"test": "craco test",
-		"eject": "react-scripts eject"
-	},
-	"eslintConfig": {
-		"extends": [
-			"react-app",
-			"react-app/jest"
-		]
-	},
-	"browserslist": {
-		"production": [
-			">0.2%",
-			"not dead",
-			"not op_mini all"
-		],
-		"development": [
-			"last 1 chrome version",
-			"last 1 firefox version",
-			"last 1 safari version"
-		]
-	}
+  "name": "casa-das-flores-frontend",
+  "version": "1.0.0",
+  "description": "Casa das Flores E-Commerce - Vue.js + Quasar",
+  "productName": "Casa das Flores",
+  "author": "Casa das Flores Team",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .js,.ts,.vue ./",
+    "format": "prettier --write \"**/*.{js,ts,vue,scss,html,md,json}\" --ignore-path .gitignore",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.9",
+    "axios": "^1.6.5",
+    "pinia": "^2.1.7",
+    "quasar": "^2.14.1",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5",
+    "yup": "^1.3.3"
+  },
+  "devDependencies": {
+    "@quasar/vite-plugin": "^1.7.0",
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "@vitejs/plugin-vue": "^5.0.3",
+    "autoprefixer": "^10.4.17",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-vue": "^9.20.1",
+    "prettier": "^3.2.4",
+    "sass": "^1.32.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12",
+    "vue-tsc": "^1.8.27"
+  },
+  "engines": {
+    "node": "^20 || ^18 || ^16",
+    "npm": ">= 6.13.4",
+    "yarn": ">= 1.21.1"
+  }
 }
