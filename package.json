@@ -20,8 +20,9 @@
 	"keywords": [
 		"node",
 		"heroku",
-		"create-react-app",
-		"react"
+		"vue",
+		"quasar",
+		"typescript"
 	],
 	"license": "MIT"
 }
